@@ -4,7 +4,7 @@ Android field-survey app for locally recording nearby Wi-Fi access points and Bl
 
 ## Build an APK
 
-Open this repository in Android Studio (current stable) and let it sync Gradle, then choose **Build → Build APK(s)**. The debug APK is normally at `app/build/outputs/apk/debug/app-debug.apk`. Requires Android SDK 35; minimum Android 8 (API 26). No Gradle wrapper is checked in, so use Android Studio or install Gradle 8.9+ locally.
+Open this repository in Android Studio (current stable) and let it sync Gradle, then choose **Build → Build APK(s)**. The checked-in Gradle 8.9 wrapper (`./gradlew`) downloads the matching Gradle distribution automatically. The debug APK is normally at `app/build/outputs/apk/debug/app-debug.apk`. Requires Android SDK 35; minimum Android 8 (API 26). From a terminal, run `./gradlew assembleDebug`.
 
 ## Use
 
