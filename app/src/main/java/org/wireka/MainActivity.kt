@@ -356,16 +356,12 @@ private fun AndroidViewMap(rows: List<JSONObject>, modifier: Modifier) {
                 }
 
                 circle.outlinePaint.strokeWidth = 2f
-                circle.title(
-                    "Possible transmitter range ≈ ${formatRange(estimated)} (rough RSSI model)"
-                )
+                circle.title = "Possible transmitter range ≈ ${formatRange(estimated)} (rough RSSI model)"
                 mapView.overlays.add(circle)
 
                 val marker = Marker(mapView)
                 marker.position = point
-                marker.title(
-                    "Observed ${observation.optString("name")} · ${observation.optString("identity")} · estimated range ${formatRange(estimated)}"
-                )
+                marker.title = "Observed ${observation.optString("name")} · ${observation.optString("identity")} · estimated range ${formatRange(estimated)}"
                 mapView.overlays.add(marker)
             }
 
